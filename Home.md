@@ -1,1 +1,1 @@
-Welcome to the konbata wiki!
+Welcome to the konbata wiki!  
