@@ -1,4 +1,4 @@
-_If you know an other python file converter, that is not listed in the selection below, feel free to contact us and let us know :)_
+_If you know other python file converter, that are not listed in the selection below, feel free to contact me and let us know :)_
 
 ---
 # Other python converter projects:
