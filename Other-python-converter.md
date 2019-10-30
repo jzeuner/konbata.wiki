@@ -33,3 +33,16 @@ Positiv:
 Negativ:
 
 **-** Its not a file converter (It has functions to load and parse data, but with the focus to do data analysis in Python, which is actual nothing negativ ;))
+
+---
+**[Pandoc](https://pandoc.org/#)**
+
+Positiv:
+
+**+** Focuses on markup formats and good in it
+
+**+** A lot of formats are supported
+
+Negativ:
+
+**-** No focus on hierarchical file formats
