@@ -35,6 +35,8 @@ Negativ:
 **-** Its not a file converter (It has functions to load and parse data, but with the focus to do data analysis in Python, which is actual nothing negativ ;))
 
 ---
+# Other converter projects
+
 **[Pandoc](https://pandoc.org/#)**
 
 Positiv:
@@ -46,3 +48,18 @@ Positiv:
 Negativ:
 
 **-** No focus on hierarchical file formats
+
+---
+**[Jsonformatter](https://jsonformatter.org/)**
+
+Positiv:
+
+**+** Focus on Json format
+
+**+** Also a beautify tool
+
+Negativ:
+
+**-** Only supports 3 formats to convert too
+
+**-** No options for configuration 
